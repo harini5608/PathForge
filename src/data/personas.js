@@ -1,0 +1,47 @@
+export const PERSONAS = [
+  {
+    id: "aisha",
+    name: "Aisha",
+    tag: "Complete Beginner",
+    blurb: "Just starting out, wants to break into AI from zero coding background.",
+    profile: {
+      name: "Aisha",
+      goal: "Become a Machine Learning Engineer",
+      experienceLevel: "Complete beginner",
+      interests: ["AI & Machine Learning"],
+      completedSkills: [],
+      weeklyHours: 5,
+      learningStyle: "Structured courses",
+    },
+  },
+  {
+    id: "rahul",
+    name: "Rahul",
+    tag: "Some Exposure",
+    blurb: "Comfortable with spreadsheets and SQL, aiming for a data analytics role.",
+    profile: {
+      name: "Rahul",
+      goal: "Break into Data Analytics",
+      experienceLevel: "Some exposure",
+      interests: ["Data Analytics", "Solving business problems"],
+      completedSkills: ["excel-sql"],
+      weeklyHours: 8,
+      learningStyle: "Mix of both",
+    },
+  },
+  {
+    id: "meera",
+    name: "Meera",
+    tag: "Career Switcher",
+    blurb: "Working web developer leveling up to full-stack with auth and databases.",
+    profile: {
+      name: "Meera",
+      goal: "Become a Full-Stack Web Developer",
+      experienceLevel: "Intermediate",
+      interests: ["Web Development", "Building things hands-on"],
+      completedSkills: ["html-css", "js-basics", "react-basics"],
+      weeklyHours: 10,
+      learningStyle: "Hands-on projects",
+    },
+  },
+];
